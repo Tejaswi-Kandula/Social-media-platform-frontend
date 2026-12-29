@@ -74,7 +74,7 @@ function PostCard({ post }) {
         <button onClick={() => handleLike()}>
           <box-icon name='like' className={clicked ? 'liked' : ''} type={clicked?"solid":"regular"} color="#6ee7b7"></box-icon> {likeCount}
         </button>
-        <button onClick={() => setOpenedComments(!openedComments)}>
+        <button onClick={() => { setOpenedComments(!openedComments); console(comments);}}>
           <box-icon name='comment' color="#6ee7b7"></box-icon> {commentsCount}
         </button>
           {openedComments && (
