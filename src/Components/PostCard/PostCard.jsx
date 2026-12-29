@@ -41,7 +41,7 @@ function PostCard({ post }) {
         }
       });
       if(res.data.message==='Comment added successfully'){
-        comments.unshift({user:comment.user, text: comment, _id: res.data.comment._id});
+        comments.unshift({user:res.data.comment.user, text: comment, _id: res.data.comment._id});
         setComment("");
         setCommentsCount(prev=>prev+1);
       }
