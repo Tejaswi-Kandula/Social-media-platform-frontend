@@ -83,7 +83,7 @@ function PostCard({ post }) {
               <div className="comments-section">
                 <div className="comments-cont">
                   {comments.map((comment,idx) => (
-                    <div key={idx} className="comment" onClick={() => console.log(comment._id)}>
+                    <div key={idx} className="comment" onClick={() => console.log(comment)}>
                       <img className="comment-avatar" src={comment.user.avatar} alt={comment.user.username} />
                       <div className="comment-author">{comment.user.username}</div>
                       <div className="comment-content">{comment.text}</div>
